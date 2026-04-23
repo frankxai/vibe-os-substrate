@@ -2,6 +2,10 @@
 
 > **State engineering for high-output creators.** Operating system for the body, mind, and chronotype that ships work the world feels.
 
+> ⚠️ **READ FIRST: [DISCLAIMER.md](DISCLAIMER.md)** — Vibe OS is a framework, not medical advice. Specific thresholds (cold plunge 4°C / 3 min, breathwork retentions, etc.) are Frank's personal protocol after years of conditioning. Do not replicate without medical clearance and progressive conditioning.
+
+> 🔀 **NOT to be confused with [`frankxai/vibe-os`](https://github.com/frankxai/vibe-os)** — that's a separate project (frequency healing audio engine, Python). This repo (`frankxai/vibe-os-substrate`) is the SIP-conformant *framework* vertical: catalogs, commands, chronotype maps. The two repos may compose via Hz canon downstream, but they are distinct sovereign artifacts. If you came here looking for the audio engine, [go there](https://github.com/frankxai/vibe-os).
+
 Vibe OS is a sovereign vertical built on SIP — Frank Riemer's daily-driver ritual stack, codified.
 
 ## What Vibe OS is
